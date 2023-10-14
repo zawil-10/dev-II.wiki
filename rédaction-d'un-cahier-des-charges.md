@@ -1,7 +1,7 @@
 ##  Cahier des Charges - Surveillance de Sites Web
 
 ## Contexte du Projet
-Notre mission consiste à développer une application de surveillance de sites web. Cette application a pour objectif de permettre à notre cliente, une développeuse web full stack, de centraliser la surveillance et la gestion des sites web de ses clients, afin d'améliorer l'efficacité de la maintenance et de la surveillance des sites web hébergés sur diverses plates-formes.
+Notre mission consiste à développer une application de surveillance de sites web. Cette application a pour objectif de permettre à notre cliente, une développeuse web full stack qui a pour principale mission la programmation d'une application ou d'un site, de centraliser la surveillance et la gestion des sites web de ses clients, afin d'améliorer l'efficacité de la maintenance et de la surveillance des sites web hébergés sur diverses plates-formes.
 
 ## Objectifs du Projet
 L'application  doit fournir les fonctionnalités suivantes .
