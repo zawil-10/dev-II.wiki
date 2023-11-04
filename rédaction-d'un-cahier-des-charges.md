@@ -18,38 +18,38 @@ L'application développée sera destinée à un usage personnel, principalement 
 ## Demandes fonctionnelles
 L'application développée devra être capable de :
 
-### Tableau de Bord
+**Tableau de Bord**
 - Afficher la liste de tous les sites surveillés.
 - Pour chaque site, indiquer son état : "Joignable", "Fonctionnement avec performances suffisantes" ou "Problème à résoudre".
 - Faciliter l'identification des sites nécessitant une attention particulière.
 
-### Surveillance des Sites
+**Surveillance des Sites**
 L'application doit être en mesure de détecter les potentielles erreurs que peuvent rencontrer les sites lors de leur fonctionnement, telles que :
 - Détecter les erreurs HTTP 500.
 - Détecter des indicateurs de performance (délai de chargement de la page).
 - Détecter des problèmes de serveur ou de connectivité IP.
 
-### Interface en Ligne de Commande
+**Interface en Ligne de Commande**
 L'application doit disposer d'une interface en ligne de commande pour interagir avec les différents sites, permettant de vérifier :
 - Le nombre de ports ouverts sur le serveur.
 - Le temps de chargement de la page d'accueil de chaque site.
 
-### Configuration des Tests
+**Configuration des Tests**
 L'application doit permettre la configuration des tests pour chaque site, y compris la définition des tests à appliquer, les méthodes de surveillance et les données à conserver dans l'historique de performance et de disponibilité.
 
-### Notifications
+**Notifications**
 En cas de problème, la cliente doit recevoir des notifications sur son poste de travail lorsqu'elle est au bureau. De plus, en cas de son absence ou pendant les week-ends, un système de notification par SMS ou par e-mail doit être prévu pour qu'elle puisse intervenir rapidement.
 
-## Contraintes
+### Contraintes
 Étant donné que la cliente est une développeuse web full stack, elle a demandé que l'application soit principalement codée en Python, le langage qu'elle utilise au quotidien. Elle souhaite également pouvoir suivre l'application une fois mise en production.
 
-## Charte graphique / ergonomie
+### Charte graphique / ergonomie
 La cliente souhaite une interface utilisateur simple et efficace, de préférence en ligne de commande. Cependant, une interface graphique sur un écran externe, telle qu'un tableau de bord affichant l'état des sites, pourrait être un ajout bénéfique.
 
-## Enveloppe budgétaire
+### Enveloppe budgétaire
 La cliente prévoit un budget alloué de 6 400 € pour le projet. Les intervenants seront rémunérés à hauteur de 128 € par heure, pour un total de 50 heures. Elle souhaite un paiement échelonné, avec un acompte de 2 000 € en début de projet, 2 000 € au milieu du projet, et le reste à la livraison du produit final.
 
-## Planification
+### Planification
 Le projet se déroulera sur une période d'un mois, avec des itérations d'une semaine. Des réunions de suivi auront lieu chaque jeudi à 15h pendant toute la durée du projet, permettant d'ajuster les demandes en fonction de l'avancement.
 
 ## Prototype MVP
