@@ -18,26 +18,32 @@ L'application développée sera destinée à un usage personnel, principalement 
 ## Demandes fonctionnelles
 L'application développée devra être capable de :
 
-**Tableau de Bord** Qui doit remplir les différents critères listes ci-dessous
+**Tableau de Bord** 
+
+Qui doit remplir les différents critères listes ci-dessous
 - Afficher la liste de tous les sites surveillés.
 - Pour chaque site, indiquer son état : "Joignable", "Fonctionnement avec performances suffisantes" ou "Problème à résoudre".
 - Faciliter l'identification des sites nécessitant une attention particulière.
 
 **Surveillance des Sites**
+
 L'application doit être en mesure de détecter les potentielles erreurs que peuvent rencontrer les sites lors de leur fonctionnement, telles que :
 - Détecter les erreurs HTTP 500.
 - Détecter des indicateurs de performance (délai de chargement de la page).
 - Détecter des problèmes de serveur ou de connectivité IP.
 
 **Interface en Ligne de Commande**
+
 L'application doit disposer d'une interface en ligne de commande pour interagir avec les différents sites, permettant de vérifier :
 - Le nombre de ports ouverts sur le serveur.
 - Le temps de chargement de la page d'accueil de chaque site.
 
 **Configuration des Tests**
+
 L'application doit permettre la configuration des tests pour chaque site, y compris la définition des tests à appliquer, les méthodes de surveillance et les données à conserver dans l'historique de performance et de disponibilité.
 
 **Notifications**
+
 En cas de problème, la cliente doit recevoir des notifications sur son poste de travail lorsqu'elle est au bureau. De plus, en cas de son absence ou pendant les week-ends, un système de notification par SMS ou par e-mail doit être prévu pour qu'elle puisse intervenir rapidement.
 
 ### Contraintes
