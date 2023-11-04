@@ -34,7 +34,7 @@ L'application doit être en mesure de détecter les potentielles erreurs que peu
 
 **Interface en Ligne de Commande**
 
-L'application doit disposer d'une interface en ligne de commande pour interagir avec les différents sites, permettant de vérifier :
+L'application doit disposer d'une interface en ligne de commande pour interagir avec les différents sites, permettant de vérifier:
 - Le nombre de ports ouverts sur le serveur.
 - Le temps de chargement de la page d'accueil de chaque site.
 
