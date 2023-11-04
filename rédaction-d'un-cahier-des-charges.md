@@ -15,7 +15,7 @@ Ce  projet serait réaliser par les  étudiants en 2 -ème bachelier TI et serai
 L’application développer sera à des fin personnel celui de la cliente 
 ## Demandes fonctionnelles
 L’outil développer devra avoir ou être à mesure de : 
-** Tableau de Bord **
+**Tableau de Bord**
 Qui doit remplir les différents critères listes ci-dessous
 * Afficher la liste de tous les sites surveillés.
 * Pour chaque site, indiquer son état : "Joignable", "Fonctionnement avec performances suffisantes" ou "Problème à résoudre".
