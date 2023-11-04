@@ -1,6 +1,6 @@
 ##  Cahier des Charges - Surveillance de Sites Web
 
-##Présentation du client 
+## Présentation du client 
 M. Geraldine Durant est une développeuse web full stack depuis pas mal d’année , elle est a son propre compte et prose ses service a des particuliers.
 M. Durant développe non seulement des sites web pour ses clients, mais elle assure
 aussi leur mise en production et leur maintenance.
