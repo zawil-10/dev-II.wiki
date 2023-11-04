@@ -1,59 +1,56 @@
-##  Cahier des Charges - Surveillance de Sites Web
+# Cahier des Charges - Surveillance de Sites Web
 
-## Présentation du client 
-M. Geraldine Durant est une développeuse web full stack depuis pas mal d’année , elle est a son propre compte et prose ses service a des particuliers.
-M. Durant développe non seulement des sites web pour ses clients, mais elle assure
-aussi leur mise en production et leur maintenance.
-## Présentation du projet 
-Notre mission consistera à développer une application de surveillance de sites web , Cette application vise à aider notre cliente à centraliser les différents site dont elle s’en occupe .  
-dans le but d'améliorer l'efficacité de la maintenance et  la surveillance de ces  sites web hébergés sur différentes plates-formes.
+## Présentation du client
+M. Geraldine Durant est une développeuse web full stack avec de nombreuses années d'expérience. Elle travaille en tant qu'indépendante et offre ses services à des particuliers. Outre le développement de sites web, M. Durant assure également leur mise en production et leur maintenance.
+
+## Présentation du projet
+Notre mission consiste à développer une application de surveillance de sites web. Cette application vise à aider notre cliente à centraliser la gestion des différents sites web dont elle a la charge. L'objectif est d'améliorer l'efficacité de la maintenance et de la surveillance de ces sites, qui sont hébergés sur différentes plates-formes.
+
 ## Objectif du client
-Elle aimerait  gagne en temp dans ses  différentes activités  pour pouvoir se consacre  plus vers du développement  web et pouvoir mettre ce temps gagne à la rechercher de d’autre clients potentiel . 
+L'objectif de M. Durant est de gagner du temps dans ses tâches actuelles afin de se concentrer davantage sur le développement web et d'utiliser le temps ainsi économisé pour la recherche de nouveaux clients potentiels.
+
 ## Intervenants
-Ce  projet serait réaliser par les  étudiants en 2 -ème bachelier TI et serait encadres par leur  professeurs  du département informatique. Pour offrit des services auprès de M. Durant
-## Public cible et utilisateur 
-L’application développer sera à des fin personnel celui de la cliente 
+Ce projet sera réalisé par des étudiants en 2ème année de bachelier en Technologies de l'Information, sous la supervision de leurs professeurs du département informatique, afin de fournir des services à M. Durant.
+
+## Public cible et utilisateur
+L'application développée sera destinée à un usage personnel, principalement par la cliente.
+
 ## Demandes fonctionnelles
-L’outil développer devra avoir ou être à mesure de : 
-**Tableau de Bord**
-Qui doit remplir les différents critères listes ci-dessous
-* Afficher la liste de tous les sites surveillés.
-* Pour chaque site, indiquer son état : "Joignable", "Fonctionnement avec performances suffisantes" ou "Problème à résoudre".
-* Faciliter l'identification des sites nécessitant une attention particulière.
-**Surveillance des Sites**
-L’application doit être en mesure de détecter les potentielles erreur que peut rencontrer les sites lors de leur fonctionnement tels que :
-* Détecter les problèmes erreurs HTTP 500
-*détecter  des indicateurs de performance (délai de chargement de la page)
-*détecter problèmes de serveur ou de connectivité IP.
+L'application développée devra être capable de :
 
-**Interface en Ligne de Commande**
-Doit avoir un interface a ligne de commande en fin d’ interagir avec les différents sites qui lui permettra de vérifier :
-*le nombre de port ouverts sur le serveur
-*le temps de chargement de la page d’accueil de chaque site 
+### Tableau de Bord
+- Afficher la liste de tous les sites surveillés.
+- Pour chaque site, indiquer son état : "Joignable", "Fonctionnement avec performances suffisantes" ou "Problème à résoudre".
+- Faciliter l'identification des sites nécessitant une attention particulière.
 
-**Configuration des Tests**
-Qui lui permettant d’avoir un suivis générale sur les modification à apporter sure les site :
-* Permettre la configuration des tests pour chaque site.
-* Définir les tests à appliquer, les méthodes de surveillance et les données à conserver dans l'historique de performance et de disponibilité.
+### Surveillance des Sites
+L'application doit être en mesure de détecter les potentielles erreurs que peuvent rencontrer les sites lors de leur fonctionnement, telles que :
+- Détecter les erreurs HTTP 500.
+- Détecter des indicateurs de performance (délai de chargement de la page).
+- Détecter des problèmes de serveur ou de connectivité IP.
 
-**Notifications**
-En cas de problème la cliente doit recevoir des notification depuis son poste de travail lorsqu’ elle est au bureau  , on doit également prévoir en cas de son absence ou pendant les weekend un système de notification qu’elle reçois soit pas SMS ou par MAIL lui indiquant le problème pour qu’elle puisse intervenir le plus rapidement possible  
+### Interface en Ligne de Commande
+L'application doit disposer d'une interface en ligne de commande pour interagir avec les différents sites, permettant de vérifier :
+- Le nombre de ports ouverts sur le serveur.
+- Le temps de chargement de la page d'accueil de chaque site.
+
+### Configuration des Tests
+L'application doit permettre la configuration des tests pour chaque site, y compris la définition des tests à appliquer, les méthodes de surveillance et les données à conserver dans l'historique de performance et de disponibilité.
+
+### Notifications
+En cas de problème, la cliente doit recevoir des notifications sur son poste de travail lorsqu'elle est au bureau. De plus, en cas de son absence ou pendant les week-ends, un système de notification par SMS ou par e-mail doit être prévu pour qu'elle puisse intervenir rapidement.
 
 ## Contraintes
-Vue que la cliente est une développeuse web full stack elle a demandé que l’application soit essentiellement corder en python qui est le langage dont elle utilise au quotidien et souhaite également pouvoir faire le suivi de l’application une fois mise en production .
+Étant donné que la cliente est une développeuse web full stack, elle a demandé que l'application soit principalement codée en Python, le langage qu'elle utilise au quotidien. Elle souhaite également pouvoir suivre l'application une fois mise en production.
 
+## Charte graphique / ergonomie
+La cliente souhaite une interface utilisateur simple et efficace, de préférence en ligne de commande. Cependant, une interface graphique sur un écran externe, telle qu'un tableau de bord affichant l'état des sites, pourrait être un ajout bénéfique.
 
-## Charte graphique / ergonomie 
-La cliente aimerai avoir articulairement  une interface utilisateur simple et efficace . elle aime travaille en console et souhaite que l’interface principale soit un utilitaire en ligne de commande .
-Par contre, une interface graphique sur un écran externe peut être un plus (par exemple,
-un Dashboard affichant de l'état des sites
+## Enveloppe budgétaire
+La cliente prévoit un budget alloué de 6 400 € pour le projet. Les intervenants seront rémunérés à hauteur de 128 € par heure, pour un total de 50 heures. Elle souhaite un paiement échelonné, avec un acompte de 2 000 € en début de projet, 2 000 € au milieu du projet, et le reste à la livraison du produit final.
 
-## Enveloppe budgétaire 
-La cliente devra prévoir un  budget alloué   de 6400€ pour le projet ,  les intervenant seront payer 128€ /h en raison du cout total d’heure qui est de  50h  ,  dont on souhaiterai avoir un avancement  de 2000€ puis 2000€ en milieu du projet  et le reste sera rendu lors de livraison  du produit final.
-## Planification 
-Le projet se dérouleront sur la période d’un mois , par itération d’une semaine elle donnera lieu un bref aperçue de l’état d’avènement . qui aura lieux chaque jeudi durant toute la durée du projet à 15h et un ajustement des demande en fonction de l’avancement .
+## Planification
+Le projet se déroulera sur une période d'un mois, avec des itérations d'une semaine. Des réunions de suivi auront lieu chaque jeudi à 15h pendant toute la durée du projet, permettant d'ajuster les demandes en fonction de l'avancement.
+
 ## Prototype MVP
-La première itération ,  permettra juste de regrouper les sites et de les afficher en console et faire un ping pour avoir les information sur leur  état s’ils sont actifs ou pas 
-
-
-
+La première itération consistera à regrouper les sites, les afficher en ligne de commande et effectuer un ping pour obtenir des informations sur leur état, en vérifiant s'ils sont actifs ou non.
