@@ -18,7 +18,7 @@ L'application développée sera destinée à un usage personnel, principalement 
 ## Demandes fonctionnelles
 L'application développée devra être capable de :
 
-**Tableau de Bord**Qui doit remplir les différents critères listes ci-dessous
+**Tableau de Bord** Qui doit remplir les différents critères listes ci-dessous
 - Afficher la liste de tous les sites surveillés.
 - Pour chaque site, indiquer son état : "Joignable", "Fonctionnement avec performances suffisantes" ou "Problème à résoudre".
 - Faciliter l'identification des sites nécessitant une attention particulière.
