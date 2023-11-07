@@ -10,13 +10,13 @@ Notre mission consiste à développer une application de surveillance de sites w
 L'objectif de M. Durant est de gagner du temps dans ses tâches actuelles afin de se concentrer davantage sur le développement web et d'utiliser le temps ainsi économisé pour la recherche de nouveaux clients potentiels.
 
 ## Intervenants
-Ce projet sera réalisé par des étudiants en 2ème année de bachelier en Technologies de l'Information, sous la supervision de leurs professeurs du département informatique, afin de fournir des services à M. Durant.
+Ce projet sera réalisé par des étudiants en 2ème année de bachelier en Technologies de l'Informatique, sous la supervision de leurs professeurs du département informatique, afin de fournir des services à M. Durant.
 
 ## Public cible et utilisateur
 L'application développée sera destinée à un usage personnel, principalement par la cliente.
 
 ## Demandes fonctionnelles
-L'application développée devra être capable de :
+L'application à développer devra posséder les fonctionnalités suivantes:
 
 **Tableau de Bord** 
 
@@ -27,16 +27,16 @@ Qui doit remplir les différents critères listes ci-dessous
 
 **Surveillance des Sites**
 
-L'application doit être en mesure de détecter les potentielles erreurs que peuvent rencontrer les sites lors de leur fonctionnement, telles que :
+L'application doit avoir la capacité de repérer les éventuelles erreurs susceptibles de survenir lors du fonctionnement des sites, telles que
 - Détecter les erreurs HTTP 500.
 - Détecter des indicateurs de performance (délai de chargement de la page).
 - Détecter des problèmes de serveur ou de connectivité IP.
 
 **Interface en Ligne de Commande**
 
-L'application doit disposer d'une interface en ligne de commande pour interagir avec les différents sites, permettant de vérifier:
-- Le nombre de ports ouverts sur le serveur.
-- Le temps de chargement de la page d'accueil de chaque site.
+L'application doit offrir une interface en ligne de commande permettant d'interagir avec les différents sites, facilitant ainsi la vérification du:
+-Nombre de ports ouverts sur le serveur.
+-Temps de chargement de la page d'accueil de chaque site.
 
 **Configuration des Tests**
 
