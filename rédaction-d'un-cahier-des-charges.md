@@ -47,16 +47,16 @@ L'application doit permettre la configuration des tests pour chaque site, y comp
 En cas d'incident, la cliente doit être notifiée sur son poste de travail lorsqu'elle est au bureau. De plus, en son absence ou durant les week-ends, un système de notification par SMS ou par e-mail doit être mis en place pour lui permettre d'intervenir rapidement.
 
 ### Contraintes
-Étant donné que la cliente est une développeuse web full stack, elle a demandé que l'application soit principalement codée en Python, le langage qu'elle utilise au quotidien. Elle souhaite également pouvoir suivre l'application une fois mise en production.
+Étant une développeuse web full stack, la cliente a expressément souhaité que l'application soit principalement développée en Python, le langage qu'elle utilise au quotidien. De plus, elle souhaite avoir la possibilité de surveiller l'application une fois qu'elle sera en production.
 
 ### Charte graphique / ergonomie
-La cliente souhaite une interface utilisateur simple et efficace, de préférence en ligne de commande. Cependant, une interface graphique sur un écran externe, telle qu'un tableau de bord affichant l'état des sites, pourrait être un ajout bénéfique.
+La cliente désire une interface utilisateur simple et efficace, de préférence en ligne de commande. Toutefois, l'ajout d'une interface graphique sur un écran externe, telle qu'un tableau de bord affichant l'état des sites, est envisagé comme un ajout potentiellement bénéfique
 
 ### Enveloppe budgétaire
 La cliente doit prévoir un budget alloué de 6 400 € pour le projet. Les intervenants seront rémunérés à hauteur de 128 € par heure, pour un total de 50 heures. Les intervenants souhaitent un paiement échelonné, avec un acompte de 2 000 € en début de projet, 2 000 € au milieu du projet, et le reste à la livraison du produit final.
 
 ### Planification
-Le projet se déroulera sur une période d'un mois, avec des itérations d'une semaine. Des réunions de suivi auront lieu chaque jeudi à 15h pendant toute la durée du projet, permettant d'ajuster les demandes en fonction de l'avancement.
+Le projet s'étendra sur une durée d'un mois, avec des itérations d'une semaine. Des réunions de suivi seront programmées chaque jeudi à 15h tout au long du projet, afin de permettre des ajustements en fonction de l'avancement.
 
 ## Prototype MVP
-La première itération consistera à regrouper les sites, les afficher en ligne de commande et effectuer un ping pour obtenir des informations sur leur état, en vérifiant s'ils sont actifs ou non.
+"Pour la première itération, l'objectif sera de regrouper les sites, de les afficher en ligne de commande et d'effectuer un ping pour obtenir des informations sur leur état, en vérifiant leur statut d'activité.
