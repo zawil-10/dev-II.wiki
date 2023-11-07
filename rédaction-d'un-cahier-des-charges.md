@@ -53,7 +53,7 @@ En cas de problème, la cliente doit recevoir des notifications sur son poste de
 La cliente souhaite une interface utilisateur simple et efficace, de préférence en ligne de commande. Cependant, une interface graphique sur un écran externe, telle qu'un tableau de bord affichant l'état des sites, pourrait être un ajout bénéfique.
 
 ### Enveloppe budgétaire
-La cliente prévoit un budget alloué de 6 400 € pour le projet. Les intervenants seront rémunérés à hauteur de 128 € par heure, pour un total de 50 heures. Elle souhaite un paiement échelonné, avec un acompte de 2 000 € en début de projet, 2 000 € au milieu du projet, et le reste à la livraison du produit final.
+La cliente doit prévoir un budget alloué de 6 400 € pour le projet. Les intervenants seront rémunérés à hauteur de 128 € par heure, pour un total de 50 heures. Les intervenants souhaitent un paiement échelonné, avec un acompte de 2 000 € en début de projet, 2 000 € au milieu du projet, et le reste à la livraison du produit final.
 
 ### Planification
 Le projet se déroulera sur une période d'un mois, avec des itérations d'une semaine. Des réunions de suivi auront lieu chaque jeudi à 15h pendant toute la durée du projet, permettant d'ajuster les demandes en fonction de l'avancement.
