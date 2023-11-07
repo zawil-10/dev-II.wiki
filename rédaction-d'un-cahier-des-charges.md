@@ -35,8 +35,8 @@ L'application doit avoir la capacité de repérer les éventuelles erreurs susce
 **Interface en Ligne de Commande**
 
 L'application doit offrir une interface en ligne de commande permettant d'interagir avec les différents sites, facilitant ainsi la vérification du:
--Nombre de ports ouverts sur le serveur.
--Temps de chargement de la page d'accueil de chaque site.
+- Nombre de ports ouverts sur le serveur.
+- Temps de chargement de la page d'accueil de chaque site.
 
 **Configuration des Tests**
 
