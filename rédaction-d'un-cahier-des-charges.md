@@ -59,4 +59,4 @@ La cliente doit prévoir un budget alloué de 6 400 € pour le projet. Les inte
 Le projet s'étendra sur une durée d'un mois, avec des itérations d'une semaine. Des réunions de suivi seront programmées chaque jeudi à 15h tout au long du projet, afin de permettre des ajustements en fonction de l'avancement.
 
 ## Prototype MVP
-"Pour la première itération, l'objectif sera de regrouper les sites, de les afficher en ligne de commande et d'effectuer un ping pour obtenir des informations sur leur état, en vérifiant leur statut d'activité.
+Pour la première itération, l'objectif sera de regrouper les sites, de les afficher en ligne de commande et d'effectuer un ping pour obtenir des informations sur leur état, en vérifiant leur statut d'activité.
