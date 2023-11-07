@@ -44,7 +44,7 @@ L'application doit permettre la configuration des tests pour chaque site, y comp
 
 **Notifications**
 
-En cas de problème, la cliente doit recevoir des notifications sur son poste de travail lorsqu'elle est au bureau. De plus, en cas de son absence ou pendant les week-ends, un système de notification par SMS ou par e-mail doit être prévu pour qu'elle puisse intervenir rapidement.
+En cas d'incident, la cliente doit être notifiée sur son poste de travail lorsqu'elle est au bureau. De plus, en son absence ou durant les week-ends, un système de notification par SMS ou par e-mail doit être mis en place pour lui permettre d'intervenir rapidement.
 
 ### Contraintes
 Étant donné que la cliente est une développeuse web full stack, elle a demandé que l'application soit principalement codée en Python, le langage qu'elle utilise au quotidien. Elle souhaite également pouvoir suivre l'application une fois mise en production.
