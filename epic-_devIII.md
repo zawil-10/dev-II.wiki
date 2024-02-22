@@ -1,4 +1,4 @@
- # TITRE EPIC : gestion du  recrutement des joueurs  ( dans le cadre de comment faire pour avoir accès au club ..)   
+ # TITRE EPIC :    gestion du  recrutement des joueurs  ( dans le cadre de comment faire pour avoir accès au club ..)   
 
 **NOM : zanmo**   
 **PRENOM: Wilfried**     
