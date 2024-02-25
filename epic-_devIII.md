@@ -1,7 +1,7 @@
 # Epic : Gestion du Recrutement et Inscription des Joueurs
 
 ## Introduction
-L'épic de gestion du recrutement et inscription des joueurs vise à créer un processus transparent et efficace pour permettre aux personnes intéressées de rejoindre notre club. Cette fonctionnalité sera intégrée au site web du projet, offrant ainsi un accès facile et intuitif pour les futurs membres.
+la  gestion du recrutement et inscription des joueurs vise à créer un processus transparent et efficace pour permettre aux personnes intéressées de rejoindre le club. Cette fonctionnalité sera intégrée au site web du projet, offrant ainsi un accès facile et intuitif pour les futurs membres.
 
 ## Périmètre de l'épic
 Ce projet comprendra les fonctionnalités suivantes :
