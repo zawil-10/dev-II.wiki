@@ -1,5 +1,5 @@
-### NOM Zanmo 
-### PRENOM Wilfried
+### NOM:    Zanmo 
+### PRENOM:    Wilfried
 
 # Epic : Gestion du Recrutement et Inscription des Joueurs
 
