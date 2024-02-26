@@ -25,4 +25,7 @@ Pour considérer cet épic comme terminé et pleinement fonctionnel, les critèr
 2. **En tant que candidat**, je veux recevoir une confirmation immédiate de la réception de ma demande d'inscription pour avoir l'assurance qu'elle a été prise en compte.
 3. **En tant qu'administrateur**, je veux pouvoir vérifier et approuver les demandes d'inscription soumises par les candidats pour maintenir un processus sélectif.
 4. **En tant qu'administrateur**, je veux recevoir des notifications automatiques lorsque de nouvelles demandes sont soumises et lorsque des actions sont requises de ma part pour une gestion efficace.
-5. **En tant que candidat**, je veux être informé du statut de ma demande d'inscription à chaque étape du processus pour rester informé et engagé.
+5. **En tant que candidat**, je veux être informé du statut de ma demande d'inscription à chaque étape du processus pour rester informé et engagé.   
+
+![image](https://github.com/zawil-10/dev-II/assets/104717728/8a01027b-bbea-439a-8a11-9c56b3a1cd65)
+
